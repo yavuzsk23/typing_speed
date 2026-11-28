@@ -4,7 +4,7 @@ class Program
 {
     static void Main()
     {
-        string sentence = "germany 2031";
+        string sentence = "Germany 2031";
 
         Console.WriteLine("write");
         Console.WriteLine(sentence);

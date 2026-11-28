@@ -10,16 +10,14 @@ class Program
         Console.WriteLine(sentence);
 
         DateTime start = DateTime.Now;
-
         string input = Console.ReadLine();
-
         DateTime end = DateTime.Now;
 
         double seconds = (end - start).TotalSeconds;
 
         if (input == sentence)
-            Console.WriteLine("Time " + seconds + " seconds");
+            Console.WriteLine("time " + seconds + " seconds");
         else
-            Console.WriteLine("You typed it incorrectly.");
+            Console.WriteLine("You typed it incorrectly ");
     }
 }

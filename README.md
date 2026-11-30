@@ -1,6 +1,6 @@
 
 # English
- This simple C# console application measures how fast and accurately a user types the text displayed on the screen (`Germany 2031`).
+ This simple C# console application measures how fast and accurately a user types the text displayed on the screen (`germany 2031`).
 
 **How It Works?**
 1. When the program starts, the target text appears on the screen and the timer begins.
@@ -10,7 +10,7 @@
 
 
 # Deutsch
-Diese einfache C#-Konsolenanwendung misst, wie schnell und genau ein Benutzer den auf dem Bildschirm angezeigten Text (`Germany 2031`) eingibt.
+Diese einfache C#-Konsolenanwendung misst, wie schnell und genau ein Benutzer den auf dem Bildschirm angezeigten Text (`germany 2031`) eingibt.
 
 **Wie funktioniert es?**
 1. Beim Starten des Programms erscheint der Zieltext auf dem Bildschirm und die Zeitmessung beginnt.
@@ -20,7 +20,7 @@ Diese einfache C#-Konsolenanwendung misst, wie schnell und genau ein Benutzer de
 
 
 # Türkçe
-Bu basit C# konsol uygulaması, kullanıcının ekranda beliren metni (`Germany 2031`) ne kadar hızlı ve doğru yazdığını ölçer.
+Bu basit C# konsol uygulaması, kullanıcının ekranda beliren metni (`germany 2031`) ne kadar hızlı ve doğru yazdığını ölçer.
 
 **Nasıl Çalışır?**
 1. Program çalıştırıldığında ekranda hedef metin görünür ve süre başlar.

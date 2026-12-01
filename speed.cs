@@ -16,7 +16,7 @@ class Program
         double seconds = (end - start).TotalSeconds;
 
         if (input == sentence)
-            Console.WriteLine("time " + seconds + " seconds");
+            Console.WriteLine("time " + seconds + " seconds ");
         else
             Console.WriteLine("You typed it incorrectly ");
     }
